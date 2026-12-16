@@ -27,3 +27,6 @@ def kg_to_lbs(kg):
     if kg < 0:
         return "重量不可為負數"
     return round(kg * 2.20462, 2)
+
+def c_to_f(c):
+    return c * 9 / 5 - 32  # 故意寫錯公式

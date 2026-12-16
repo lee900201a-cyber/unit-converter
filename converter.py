@@ -13,3 +13,12 @@ def km_to_miles(km):
 if __name__ == "__main__":
     print("攝氏 25 度 =", c_to_f(25), "華氏")
     print("10 公里 =", km_to_miles(10), "英里")
+
+# 在原本的函式下方新增：
+def kg_to_lbs(kg):
+    return kg * 2.20462
+
+if __name__ == "__main__":
+    print("攝氏 25 度 =", c_to_f(25), "華氏")
+    print("10 公里 =", km_to_miles(10), "英里")
+    print("50 公斤 =", kg_to_lbs(50), "磅")
